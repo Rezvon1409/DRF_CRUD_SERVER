@@ -1,2 +1,5 @@
 .venv/
+.vscode
+.env
+media
 db.sqlite3

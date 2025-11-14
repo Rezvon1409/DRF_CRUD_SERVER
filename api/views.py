@@ -27,6 +27,7 @@ def post_list_create(request):
         serializer = PostSerializer(posts, many=True)
         return Response(serializer.data)
 
+
     elif request.method == 'POST':
         serializer = PostSerializer(data=request.data)
         if serializer.is_valid():
